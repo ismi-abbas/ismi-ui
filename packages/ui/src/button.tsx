@@ -1,6 +1,6 @@
 import * as React from "react";
 import { Button as BaseButton } from "@base-ui/react/button";
-import { css } from "./styled-system/css";
+import { css } from "./styled-system/css/index.mjs";
 
 export interface ButtonProps extends React.ComponentPropsWithoutRef<
   typeof BaseButton

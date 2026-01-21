@@ -1,2 +1,2 @@
 @layer reset, base, tokens, recipes, utilities;
-@import url("@ismi-ui/react/dist/styles.css");
+@import url('@ismi-ui/react/styles.css');

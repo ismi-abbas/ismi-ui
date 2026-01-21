@@ -1,5 +1,5 @@
 import './App.css';
-import { Button, Card, Code } from '@ismi-ui/react';
+import { Button } from '@ismi-ui/react';
 
 const App = () => {
   return (
@@ -18,12 +18,6 @@ const App = () => {
         <Button variant="primary">Primary Button</Button>
         <Button variant="secondary">Secondary</Button>
         <Button variant="outline">Outline</Button>
-      </div>
-
-      <div style={{ marginTop: '2rem' }}>
-        <Card title="Welcome" href="https://example.com">
-          This is a card component from <Code>@repo/ui</Code>
-        </Card>
       </div>
     </div>
   );
